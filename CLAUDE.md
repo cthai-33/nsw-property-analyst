@@ -13,6 +13,17 @@ The goal is to build a small NSW Property Analyst tool that answers questions ab
 - `outputs/` contains generated charts and reports
 - `tests/` contains test files
 
+## Current project architecture:
+
+src/
+  data_loader.py   -> loads datasets
+  analysis.py      -> contains analysis functions
+  main.py          -> application entrypoint
+
+data/
+  property_data.csv
+
+
 ## Working Rules
 
 - Keep the project simple and beginner-friendly
