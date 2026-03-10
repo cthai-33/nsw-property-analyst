@@ -1,0 +1,10 @@
+suburb,date,property_type,bedrooms,median_price
+Newcastle,2022-01,unit,2,620000
+Newcastle,2023-01,unit,2,650000
+Newcastle,2024-01,unit,2,690000
+Parramatta,2022-01,unit,2,720000
+Parramatta,2023-01,unit,2,760000
+Parramatta,2024-01,unit,2,810000
+Ryde,2022-01,unit,2,800000
+Ryde,2023-01,unit,2,830000
+Ryde,2024-01,unit,2,860000
